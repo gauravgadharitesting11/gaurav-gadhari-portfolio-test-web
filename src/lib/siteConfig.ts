@@ -41,7 +41,7 @@ export const siteMetadata = {
 
 // Hero section configuration
 export const heroConfig = {
-  name: "Gaurav Gadhari",
+  name: "Gaurav Gadhari T11",
   title: "YouTuber",
   tagline: "Creating videos that inspire, entertain, and connect.",
   typingSpeed: 50
@@ -89,7 +89,7 @@ export const projectsConfig = {
   projects: [
     {
       id: "video-editing",
-      title: "Video Editing Mastery",
+      title: "Video Editing Mastery Tutorial",
       description: "A comprehensive series diving deep into professional video editing techniques, workflows, and creative storytelling methods.",
       image: videoEditingImage,
       path: "/project/video-editing",
